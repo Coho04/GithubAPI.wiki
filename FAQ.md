@@ -9,5 +9,3 @@ Refer to the [Getting Started](#getting-started) page for basic usage examples a
 
 ### Where can I find the full documentation?
 The full documentation is available [here](https://coho04.github.io/GithubAPI/).
-
-For more FAQs, visit our [FAQ section](https://github.com/coho04/GithubAPI/wiki/FAQ).
