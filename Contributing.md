@@ -48,11 +48,11 @@ If you find a bug or have a feature request, please open an issue in the [issue 
 
 Thank you for your contributions!
 
-For more detailed guidelines, refer to the [Contributing Guide](CONTRIBUTING.md).
+For more detailed guidelines, refer to the [Contributing Guide](https://github.com/Coho04/GithubAPI/blob/main/CONTRIBUTING.md).
 
 ## Code of Conduct
 
-Please note that this project is released with a [Contributor Code of Conduct](CODE_OF_CONDUCT.md). By participating in this project, you agree to abide by its terms.
+Please note that this project is released with a [Contributor Code of Conduct](https://github.com/Coho04/GithubAPI/blob/main/CONTRIBUTING.md). By participating in this project, you agree to abide by its terms.
 
 ## Contact
 
