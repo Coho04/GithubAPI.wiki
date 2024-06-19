@@ -3,13 +3,13 @@
 ---
 
 ## Useful Links
-- [Installation](#installation)
-- [Getting Started](#getting-started)
-- [API Documentation](#api-documentation)
-- [Contributing Guide](CONTRIBUTING.md)
+- [Installation](https://github.com/Coho04/GithubAPI/wiki/Installation)
+- [Getting Started](https://github.com/Coho04/GithubAPI/wiki/Getting-Started)
+- [API Documentation](https://github.com/Coho04/GithubAPI/wiki/API-Documentation)
+- [Contributing Guide](https://github.com/Coho04/GithubAPI/blob/main/CONTRIBUTING.md)
 - [FAQ](https://github.com/coho04/GithubAPI/wiki/FAQ)
-- [License](LICENSE)
-- [Contact](#contact)
+- [License](https://github.com/Coho04/GithubAPI/blob/main/LICENSE)
+- [Contact](https://github.com/Coho04/GithubAPI/wiki/Contact)
 
 ## Stay Connected
 - Email: cohohohn04@gmail.com
